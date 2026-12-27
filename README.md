@@ -34,7 +34,7 @@ The Power BI report contains four interactive pages:
 - Plant Operator
 - Plant Manager
 - Analyst
-- 
+  
 4. Data Confidentiality Notice
   
 Due to a Non-Disclosure Agreement (NDA) with the organization, the original company dataset and confidential business information cannot be shared publicly.
