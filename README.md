@@ -45,8 +45,12 @@ maintain data privacy and confidentiality.
    
 a. Chemical Consumption: Monthly consumption of N, Ni and P was compared across August, September and October 2023. October shows the highest overall stacked
    consumption.
+   
 b. Skull Maintenance: October recorded the highest maintenance figure, while September recorded the lowest.
+
 c. Oxygen Requirement: August had the highest oxygen requirement, followed by October. September showed a reduction.
+
 d. Grade Analysis: The dashboard tracks production grades month-wise, with a displayed total grade count of 2,059.
+
 e. Production & Energy Consumption: The dashboard compares production (MT) and energy consumption (kWh per ton) across different product grades.
 
